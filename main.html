@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Tasks</h1>
+            <p id="date"></p>
+        </header>
+
+        <div class="input-row">
+            <input type="text" id="taskInput" placeholder="Write Your Task..." maxlength="100">
+            <button id="addTask">+</button>
+        </div>
+        
+        <div class="filters">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="active">Active</button>
+            <button data-filter="done">Done</button>
+        </div>
+        <div class="task-list" id="taskList"></div>
+        <div class="footer" id="footer"></div>
+    </div>
+</body>
+</html>
